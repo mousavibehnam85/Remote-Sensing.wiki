@@ -43,14 +43,14 @@ write.csv(Trend_at_30, output_file_path, row.names = FALSE)
 
 
 # Plotting with specified color scale
-ggplot(data = df, aes(x = Longitude, y = Latitude, fill = Value)) +
-  geom_tile() +
-  scale_fill_gradient2(low = "green", mid = "red", high = "black", 
+   ggplot(data = df, aes(x = Longitude, y = Latitude, fill = Value)) +
+    geom_tile() +
+    scale_fill_gradient2(low = "green", mid = "red", high = "black", 
                        midpoint = 2, limit = c(0, 3.9), 
                        space = "Lab", na.value = "white") +
-  labs(fill = "Frequency of Extreme Heat Days", 
-       title = "Heat Map of Extreme Heat Days") +
-  coord_fixed()
+    labs(fill = "Frequency of Extreme Heat Days", 
+         title = "Heat Map of Extreme Heat Days") +
+    coord_fixed()
 
 
 
@@ -91,16 +91,17 @@ write.csv(Temp_28, output_file_path, row.names = FALSE)
 
 
 # Plotting with specified color scale
-ggplot(data = df, aes(x = Longitude, y = Latitude, fill = Value)) +
-  geom_tile() +
-  scale_fill_gradient2(low = "green", mid = "red", high = "black", 
+  ggplot(data = df, aes(x = Longitude, y = Latitude, fill = Value)) +
+    geom_tile() +
+    scale_fill_gradient2(low = "green", mid = "red", high = "black", 
                        midpoint = 2, limit = c(0, 365), 
                        space = "Lab", na.value = "white") +
-  labs(fill = "Frequency of Extreme Heat Days", 
-       title = "Heat Map of Extreme Heat Days") +
-  coord_fixed()
+    labs(fill = "Frequency of Extreme Heat Days", 
+        title = "Heat Map of Extreme Heat Days") +
+    coord_fixed()
 
 
+<img width="1072" alt="Temp_28_Screen Shot" src="https://github.com/mousavibehnam85/Remote-Sensing/assets/154640858/c42d1215-0357-40ac-a16c-b78a8e344b2f">
 
 
 
@@ -139,11 +140,14 @@ write.csv(Temp_32, output_file_path, row.names = FALSE)
 
 
 # Plotting with specified color scale
-ggplot(data = df, aes(x = Longitude, y = Latitude, fill = Value)) +
-  geom_tile() +
-  scale_fill_gradient2(low = "green", mid = "red", high = "black", 
+  ggplot(data = df, aes(x = Longitude, y = Latitude, fill = Value)) +
+    geom_tile() +
+    scale_fill_gradient2(low = "green", mid = "red", high = "black", 
                        midpoint = 2, limit = c(0, 365), 
                        space = "Lab", na.value = "white") +
-  labs(fill = "Frequency of Extreme Heat Days", 
-       title = "Heat Map of Extreme Heat Days") +
-  coord_fixed()
+    labs(fill = "Frequency of Extreme Heat Days", 
+        title = "Heat Map of Extreme Heat Days") +
+    coord_fixed()
+
+
+<img width="1078" alt="Temp32_Screen Shot" src="https://github.com/mousavibehnam85/Remote-Sensing/assets/154640858/f2146f6c-d399-4ca5-9b1f-c7340bfaabba">
